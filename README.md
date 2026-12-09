@@ -14,7 +14,7 @@
 
 
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0d1117,100:161b22&text=RAJAT%20SHARMA&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Full%20Stack%20Engineer%20%7C%20AI%20Engineer&descAlignY=62&descSize=17&animation=fadeIn" width="100%"/>
+<!-- <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0d1117,100:161b22&text=RAJAT%20SHARMA&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Full%20Stack%20Engineer%20%7C%20AI%20Engineer&descAlignY=62&descSize=17&animation=fadeIn" width="100%"/>
 
 <br/>
 
@@ -32,7 +32,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+AI-powered+products;Exploring+LLMs%2C+RAG+%26+Agentic+AI;Full+Stack+Development+%7C+System+Design;Code+%E2%86%92+Learn+%E2%86%92+Build+%E2%86%92+Repeat" />
 
-</div>
+</div> -->
 
 ---
 
