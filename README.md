@@ -36,21 +36,6 @@
 
 ---
 
-## `$ whoami`
-
-```text
-Rajat Sharma
-──────────────────────────────────────────────
-
-Role        → Full Stack Developer / AI Engineer
-Focus       → AI Applications • LLMs • RAG • Backend Systems
-Stack       → TypeScript • React • Node.js • Python
-Currently   → Learning LangChain • System Design • Cloud
-Mindset     → Build things that are useful.
-```
-
----
-
 ## `$ stack`
 
 <div align="center">
