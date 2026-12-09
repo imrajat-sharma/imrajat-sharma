@@ -4,13 +4,13 @@
   <img alt="imrajat-sharma's GitHub profile" src="dark_mode.svg" />
 </picture>
 
-<div align="center">
+<!-- <div align="center"> -->
 
-<picture>
+<!-- <picture>
   <source media="(prefers-color-scheme: dark)" srcset="mascot-dark.gif" />
   <source media="(prefers-color-scheme: light)" srcset="mascot-light.gif" />
   <img alt="Chibi CRT mascot that looks around and changes expressions" src="mascot-dark.gif" width="200" />
-</picture>
+</picture> -->
 
 
 
