@@ -38,7 +38,7 @@
 
 ## `$ stack`
 
-<div align="center">
+<div align="left">
   <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,express,python,postgresql,mongodb,git,docker,vercel,bash,linux" alt="TypeScript, JavaScript, React, Node.js, Express, Python, PostgreSQL, MongoDB, Git, Docker, Vercel, Linux" width="560" />
   <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/langchain-color.svg" alt="langchain" width=38 height=38>
 </div>
@@ -56,8 +56,8 @@
 
 ## `$ social`
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/imrajat-sharma"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
+<div align="left">
+  <a href="https://www.linkedin.com/in/imrajat-sharma"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width=38 /></a>
   &nbsp;
-  <a href="https://github.com/imrajat-sharma"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>
+  <a href="https://github.com/imrajat-sharma"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" width=38 /></a>
 </div>
