@@ -39,7 +39,7 @@
 ## `$ stack`
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,express,python,postgresql,mongodb,git,docker,vercel,linux" alt="TypeScript, JavaScript, React, Node.js, Express, Python, PostgreSQL, MongoDB, Git, Docker, Vercel, Linux" width="560" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,express,python,postgresql,mongodb,git,docker,vercel,bash,linux" alt="TypeScript, JavaScript, React, Node.js, Express, Python, PostgreSQL, MongoDB, Git, Docker, Vercel, Linux" width="560" />
 </div>
 
 ---
