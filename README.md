@@ -57,7 +57,7 @@
 ## `$ social`
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/imrajat-sharma"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/imrajat-sharma"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
   &nbsp;
-  <a href="https://github.com/imrajat-sharma"><img src="https://img.shields.io/badge/GitHub-imrajat--sharma-181717?style=flat-square&logo=github" alt="GitHub" /></a>
+  <a href="https://github.com/imrajat-sharma"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>
 </div>
